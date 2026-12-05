@@ -12,6 +12,9 @@ I run Pixl8 Group, where we build software for membership organisations, associa
 
 - [RustCFML-Docker](https://github.com/RustCFML/RustCFML-Docker): reference multi-arch Docker image (`ghcr.io/rustcfml/rustcfml`)
 - [RustCFML-Cloudflare-worker](https://github.com/RustCFML/RustCFML-Cloudflare-worker): RustCFML running on Cloudflare Workers
+- [RustCFML-Extension-AI](https://github.com/RustCFML/RustCFML-Extension-AI): build AI agents in Rust with the fluency of RustCFML
+- [RustCFML-Extension-Browser](https://github.com/RustCFML/RustCFML-Extension-Browser): headless browser automation from RustCFML
+- [RustCFML-Extension-Typst](https://github.com/RustCFML/RustCFML-Extension-Typst): Typst document generation from RustCFML
 - [RustCFML-Extension-PIIDetection](https://github.com/alexskinner/RustCFML-Extension-PIIDetection): PII detection functions with embedded CPU inference
 
 ### Pixl8 Preside Platform
