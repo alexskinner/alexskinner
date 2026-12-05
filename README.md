@@ -1,0 +1,39 @@
+# Hi, I'm Alex Skinner 👋
+
+**CEO of [Pixl8 Group](https://pixl8.com)** · London, UK
+
+I run Pixl8 Group, where we build software for membership organisations, associations and charities. I still write code, mostly in Rust and CFML, and lately a lot of it is about AI tooling and running LLMs locally.
+
+---
+
+### 🦀 Founder & maintainer
+
+**[RustCFML](https://github.com/RustCFML/RustCFML)**: a CFML interpreter written in Rust. It brings the ColdFusion language to a fast, memory-safe runtime that runs anywhere, including at the edge.
+
+- [RustCFML-Docker](https://github.com/RustCFML/RustCFML-Docker): reference multi-arch Docker image (`ghcr.io/rustcfml/rustcfml`)
+- [RustCFML-Cloudflare-worker](https://github.com/RustCFML/RustCFML-Cloudflare-worker): RustCFML running on Cloudflare Workers
+- [RustCFML-Extension-PIIDetection](https://github.com/alexskinner/RustCFML-Extension-PIIDetection): PII detection functions with embedded CPU inference
+
+### Pixl8 Preside Platform
+
+I contribute to **[Preside](https://github.com/pixl8/Preside-CMS)**, Pixl8's open source CMS and application framework for Lucee, built on ColdBox. It's the foundation for our products.
+
+### Other open source I contribute to
+
+| Project | What it is |
+|---|---|
+| [Obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser for AI agents and web scraping (Rust) |
+| [KiteSQL](https://github.com/KipData/KiteSQL) | Embedded SQL database for Rust with a typed ORM and pluggable LMDB/RocksDB storage |
+| [KiteSQL-MySQL](https://github.com/alexskinner/KiteSQL-MySQL) | Extended MySQL compatibility for KiteSQL |
+| [langextract-cfml](https://github.com/alexskinner/langextract-cfml) | A CFML port of the LangExtract library |
+
+### Things I'm tinkering with
+
+- Running large models locally on DGX Spark and other hardware ([local-llm-hosting](https://github.com/alexskinner/local-llm-hosting), [qwen38-flash-spark-blend](https://github.com/alexskinner/qwen38-flash-spark-blend))
+- Claude Code skills, agents and workflows
+
+---
+
+**Languages and tools:** Rust · CFML · TypeScript · Python · Docker · Cloudflare Workers
+
+🌐 [pixl8.com](https://pixl8.com)
