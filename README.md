@@ -19,6 +19,8 @@ I run Pixl8 Group, where we build software for membership organisations, associa
 
 **[KiteSQL-MySQL](https://github.com/alexskinner/KiteSQL-MySQL)**: extended MySQL compatibility for [KiteSQL](https://github.com/KipData/KiteSQL), the embedded SQL database for Rust.
 
+**[langextract-cfml](https://github.com/alexskinner/langextract-cfml)**: a CFML port of the LangExtract library.
+
 ### Pixl8 Preside Platform
 
 I contribute to **[Preside](https://github.com/pixl8/Preside-CMS)**, Pixl8's open source CMS and application framework for Lucee, built on ColdBox. It's the foundation for our products.
@@ -29,7 +31,6 @@ I contribute to **[Preside](https://github.com/pixl8/Preside-CMS)**, Pixl8's ope
 |---|---|
 | [Obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser for AI agents and web scraping (Rust) |
 | [KiteSQL](https://github.com/KipData/KiteSQL) | Embedded SQL database for Rust with a typed ORM and pluggable LMDB/RocksDB storage |
-| [langextract-cfml](https://github.com/alexskinner/langextract-cfml) | A CFML port of the LangExtract library |
 
 ### Things I'm tinkering with
 
