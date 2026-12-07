@@ -6,6 +6,11 @@ I run Pixl8 Group, where we build software for membership organisations, associa
 
 ---
 
+### 🔨 What I'm working on right now
+
+- **MySQL compatibility in KiteSQL** ([milestone](https://github.com/KipData/KiteSQL/milestone/4)): adding pluggable `SqlDialect` hooks to KiteSQL core so MySQL behaviour can live in [KiteSQL-MySQL](https://github.com/alexskinner/KiteSQL-MySQL) without a fork. Progress is tracked in [#419](https://github.com/KipData/KiteSQL/issues/419).
+- **Rendering fixes in Obscura** ([my open PRs](https://github.com/h4ckf0r0day/obscura/pulls/alexskinner)): getting layout and computed CSS closer to what real browsers produce.
+
 ### 🦀 Founder & maintainer
 
 **[RustCFML](https://github.com/RustCFML/RustCFML)**: a CFML interpreter written in Rust. It brings the ColdFusion language to a fast, memory-safe runtime that runs anywhere, including at the edge.
