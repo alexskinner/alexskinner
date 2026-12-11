@@ -40,6 +40,7 @@ I contribute to **[Preside](https://github.com/pixl8/Preside-CMS)**, Pixl8's ope
 ### Things I'm tinkering with
 
 - Running large models locally on DGX Spark and other hardware ([local-llm-hosting](https://github.com/alexskinner/local-llm-hosting), [qwen38-flash-spark-blend](https://github.com/alexskinner/qwen38-flash-spark-blend))
+- [usbstoragescreen](https://github.com/alexskinner/usbstoragescreen): a Raspberry Pi Zero 2 W that plugs into a PC as a USB drive and plays the pictures and videos on it over HDMI
 - Claude Code skills, agents and workflows
 
 ---
